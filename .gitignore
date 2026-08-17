@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+.venv/
+*.py[cod]
+dataset/*.csv
+images/*.png
+model/*.pkl
+reports/*.pdf
+reports/*.docx
+dashboard/prediction_history.csv

@@ -1,0 +1,11 @@
+2026-08-06 13:00:41,409 | INFO | __main__ | XGBoost unavailable; skipped.
+2026-08-06 13:00:41,409 | INFO | __main__ | LightGBM unavailable; skipped.
+2026-08-06 13:00:41,409 | INFO | __main__ | CatBoost unavailable; skipped.
+2026-08-06 13:00:41,735 | WARNING | __main__ | Random Forest skipped: [WinError 5] Access is denied
+2026-08-06 13:00:42,324 | WARNING | __main__ | Extra Trees skipped: [WinError 5] Access is denied
+2026-08-06 13:01:28,664 | INFO | __main__ | XGBoost unavailable; skipped.
+2026-08-06 13:01:28,664 | INFO | __main__ | LightGBM unavailable; skipped.
+2026-08-06 13:01:28,664 | INFO | __main__ | CatBoost unavailable; skipped.
+2026-08-06 13:06:17,736 | INFO | __main__ | XGBoost unavailable; skipped.
+2026-08-06 13:06:17,744 | INFO | __main__ | LightGBM unavailable; skipped.
+2026-08-06 13:06:17,744 | INFO | __main__ | CatBoost unavailable; skipped.
